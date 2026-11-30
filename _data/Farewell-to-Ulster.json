@@ -3808,7 +3808,7 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0238",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "C37628AB-D572-4377-97C5-919D4D584C96",
         "D99D600E-BC3A-4F79-9EBE-72B91600E03D"
@@ -5508,14 +5508,14 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0369",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "39115802-1A7D-4AA3-8FA4-A85FB2E10E5F",
         "C37628AB-D572-4377-97C5-919D4D584C96",
         "F4EEE959-EC1D-4839-95DE-574EB410524F"
       ],
       "text" : "slice Ormeau batch loaf\nmirror cut crust to crust\n\nlashings of marmalade\nloves spreading butter",
-      "title" : "Reading last thing at night",
+      "title" : "In bed snack",
       "uuid" : "600C58CE-86F9-47E8-A1B9-3C3516652F88"
     },
     {
@@ -6938,11 +6938,11 @@
       "category" : "lyric",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0481",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "6D87E02A-A247-4394-B411-F16067F44E70"
       ],
-      "text" : "I'm ready to go\nbut no I don't know\nno I don't know\nwhere i'm going",
+      "text" : "no I don't know\nwhere i'm going",
       "title" : "Ready to go",
       "uuid" : "75104838-3171-4316-B9A3-173B8FD9D7FF"
     },
@@ -8958,11 +8958,11 @@
       "category" : "ironic",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0641",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "188EDF96-FA3A-461D-A705-CB3064D8E84E"
       ],
-      "text" : "each of us\nhave been given\nsome Premium Bonds\n\nERNIE decides\nthe winners\nrandomly",
+      "text" : "each of us\nhave been given\nsome Premium Bonds\n\nERNIE random \nwinners",
       "title" : "Random",
       "uuid" : "AD99B544-5896-4026-8081-3682C175B77D"
     },
@@ -9275,7 +9275,7 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0667",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "8ED11B87-901F-44F0-ADC3-F4DE88EFBA87"
       ],
@@ -10738,12 +10738,12 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0789",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "2500E8D7-9B12-40B6-BD54-9475EF8F696F"
       ],
-      "text" : "Book at Bedtime\non the radio\nevery night\nlistening",
-      "title" : "Radio reader",
+      "text" : "transistor radio\nevery night\nlisten to\nread a\nbook",
+      "title" : "Book at Bedtime",
       "uuid" : "DE742260-D8C6-491A-BE08-0A222A7D5BAC"
     },
     {
