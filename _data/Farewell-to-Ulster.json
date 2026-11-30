@@ -5246,12 +5246,12 @@
       "category" : "narrative",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0348",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "16DCAB0F-749D-4169-A3AE-7E61463927A3",
         "FD27B4E1-20DF-4086-B49A-B2A28CCF9AB3"
       ],
-      "text" : "snowing in April\ndark cubbyhole\n\nshelves behind shared bed\nfull of old volumes \nof Punch\n\nengraved cartoons\nold characters\nand jokes\n\nMum persuaded Lady Rowan\nto lend us the stable house\nbehind Tollymore carpark\n\nmy blue and white wooly hat \nsprouts its fluffy flat tassel\n\nI'm wearing it next to \nGordon in bed",
+      "text" : "snowing in April\ndark cubbyhole\n\nshelves behind shared bed\nfull of old volumes \nof Punch\n\nengraved cartoons\nold characters\nand jokes\n\nMum persuaded Lady Rowan\nto lend us the stable house\nbehind Tollymore carpark\n\nmy blue and white wooly hat \nsprouts its fluffy flat tassel\n\nI'm wearing it next to \nGordon in bed\n\nDad takes our photograph ",
       "title" : "Punch",
       "uuid" : "CF45B047-8963-4DD3-89BB-88B649226D18"
     },
@@ -7130,11 +7130,11 @@
       "category" : "descriptive",
       "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
       "fileOrder" : "0496",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "38748FDE-EDBA-4F62-851C-FCA560C08CB1"
       ],
-      "text" : "drip dry Robin Hood\nred indian quiver\n\ncenturion breastplate\nsword scabbard helmet\n\nstab you stunt knife\nspring blade handle",
+      "text" : "drip dry Robin Hood\nRed Indian quiver\n\ncenturion breastplate\nsword scabbard helmet\n\nstab you stunt knife\nspring blade handle",
       "title" : "Props",
       "uuid" : "D0065803-E4CA-49ED-A0A7-F1DD32F074C8"
     },
@@ -9520,7 +9520,7 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0687",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "8ED11B87-901F-44F0-ADC3-F4DE88EFBA87"
       ],
@@ -9776,11 +9776,11 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0708",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "5FA026D7-1400-439A-AEC0-242DFF0EC504"
       ],
-      "text" : "keep us out\nkeep them in\npassing the gate of the loony bin",
+      "text" : "keep us out keep them in\npassing the gate of \nthe loony bin",
       "title" : "Purdysburn",
       "uuid" : "7CD4546E-F8E4-4870-9F37-48AB92EF05BE"
     },
