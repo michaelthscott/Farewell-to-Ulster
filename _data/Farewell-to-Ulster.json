@@ -7091,11 +7091,11 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0493",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "AA707FA9-C24F-41C3-B7C5-E6B50269A1EC"
       ],
-      "text" : "Ena's kitchen\nback door in\ngetting things \nredded up",
+      "text" : "Ena's kitchen\nback door hello\ngetting things \nredded up",
       "title" : "Redded up",
       "uuid" : "570F983F-8C14-4533-8E9A-8EE6DD824258"
     },
@@ -7850,12 +7850,12 @@
       "category" : "narrative",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0553",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "9924A588-F82D-4241-87C0-2435F61CD7FB",
         "C5018569-1A28-4BF3-9D97-7ED6F1768BC7"
       ],
-      "text" : "what am I going to do\nI broke it and it's bust\n\nI wanted so bad\nthat crap metal watchstrap\nfell in love with a newspaper picture\n\nGrandpa Rip's Rolex\ngiven by Mum to me\nslim like a silver biscuit\n\nI made it modern\nwith this spacecraft strap\n\ntapered steel bands\ncut out circles\n\nnasty little clip",
+      "text" : "what am I going to do\nI broke it and it's bust\n\nI wanted it so bad\nthat crap metal watchstrap\nfell in love with a newspaper picture\n\nGrandpa Rip's Rolex\ngiven by Mum to me\nslim like a silver biscuit\n\nspacecraft strap\nmade it modern\n\ncut out circles two\ntapered steel bands\n\nnasty little clip",
       "title" : "Regret",
       "uuid" : "01C07F87-3BBB-451C-A2FF-3EAFC7269C55"
     },
@@ -9200,11 +9200,11 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0661",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "6F93BE34-0064-474B-A55B-A6D7CB2FCBC8"
       ],
-      "text" : "under and over\nover and under",
+      "text" : "under over\nover under",
       "title" : "Reef knot",
       "uuid" : "005C74ED-7047-4E15-9906-A7C00BBBDE61"
     },
