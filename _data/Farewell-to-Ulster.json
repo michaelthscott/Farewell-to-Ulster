@@ -1173,14 +1173,14 @@
       "category" : "narrative",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0043",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "01D182F4-777F-455D-833C-7993AC66EC42",
         "160CB9BF-7680-4F40-A253-3259DB5A5A62",
         "281DAE71-EDFB-43F5-981C-39C6B8C20B39",
         "D2B90C69-8D8B-4812-85BF-5717D55ADC26"
       ],
-      "text" : "in a clearing on a log\nMum explains to me how she thinks\n\nyour father and I will have to get a divorce\n\nI can't do anything right\nhe criticises everything I do\n\nis she going to cry\n\nI'm a bit young for this\nnot much I can do\nbut listen\n\nI'm the one she told",
+      "text" : "in a clearing on a log\nMum explains to me \nhow she thinks\n\nyour father and I \nwill have to get a divorce\n\nI can't do anything right\ncriticises everything I do\n\nis she going to cry\n\nI'm a bit young for this\nnot much I can do\nbut listen\n\nI'm the one she told",
       "title" : "Responsibility",
       "uuid" : "DA6AA884-F0DC-4DCE-94C3-1E21F1D01DDD"
     },
@@ -6011,7 +6011,7 @@
       "category" : "descriptive",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0407",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "0764142C-6140-412D-9E14-D0AB2BE58E87",
         "B564F8D2-7F95-4CAA-B1AC-381B807E2437"
@@ -6100,7 +6100,7 @@
       "category" : "descriptive",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0414",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "BCFF7E65-2944-4526-B82A-851A9C95D343",
         "C37628AB-D572-4377-97C5-919D4D584C96"
@@ -8428,11 +8428,11 @@
       "category" : "complaint",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0599",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "876C0503-2522-4DE9-97AB-A98F9660FA0D"
       ],
-      "text" : "here i am\nthe wild orator\npreaching from\nthe tuck shop steps",
+      "text" : "here I am\nthe wild orator\npreaching from\nthe Tuck Shop steps",
       "title" : "Revolutionary",
       "uuid" : "BE1BC1A5-82F6-4D2B-9609-08D9CA6307E2"
     },
@@ -10091,11 +10091,11 @@
       "category" : "ironic",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0735",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "1291394B-42B9-4035-9CE4-3B99CEE779C4"
       ],
-      "text" : "while wasted words go up in prayer\nwe stand up sit and kneel\n\nfrom spire to graveyard\nthe crow flies \n\nup out of here",
+      "text" : "while wasted words go up in prayer\nwe stand up sit and kneel\n\nfrom spire to graveyard\nthe crow flies \n\nup and out of here",
       "title" : "Religion",
       "uuid" : "EBCC1683-5765-4512-8AB2-A353E76D52AA"
     },
@@ -10103,7 +10103,7 @@
       "category" : "complaint",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0736",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "876C0503-2522-4DE9-97AB-A98F9660FA0D"
       ],
@@ -11373,7 +11373,7 @@
       "category" : "descriptive",
       "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
       "fileOrder" : "0842",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "F56657FC-2FE4-4CCC-8DAD-367780E34440"
       ],
