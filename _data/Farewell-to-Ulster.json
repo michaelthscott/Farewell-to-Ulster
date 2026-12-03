@@ -1355,12 +1355,12 @@
       "category" : "narrative",
       "eraUUID" : "03C1D8E2-5CAD-4A17-AC7C-F7362CC4560C",
       "fileOrder" : "0057",
-      "scratchpad" : "mirror mirror mirror\ninfinite alcove above my sink\n\nhare grappling\nnavy rollneck stare\ncupboards carpet floor",
-      "status" : "getting started",
+      "scratchpad" : "mirror mirror mirror\ninfinite alcove above my sink\n\nhair grappling\nnavy rollneck stare\ncupboards carpet floor",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D2B90C69-8D8B-4812-85BF-5717D55ADC26"
       ],
-      "text" : "midnight blue tight high rollneck\nlooking at myself in the mirror again",
+      "text" : "\ninfinite mirror\naround my sink\ngrappling with my hair\n\nmidnight blue\nnavy rollneck stare\nconfronting myself again",
       "title" : "Rollneck",
       "uuid" : "AF1BADAF-641E-4CE8-9828-BD46C895642A"
     },
@@ -4629,7 +4629,7 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0300",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "2E667939-4314-420D-89FF-4FC512542ACB",
         "6643ED8B-5E85-40B2-B9B9-2913DACAA915"
@@ -8301,7 +8301,7 @@
         "ABC8E250-A07A-469B-968D-B37789EE87C3"
       ],
       "fileOrder" : "0589",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "2E667939-4314-420D-89FF-4FC512542ACB",
         "67D1AC15-8A69-415E-B96E-CA7411894A1D"
@@ -8826,7 +8826,7 @@
       "category" : "lament",
       "eraUUID" : "E86C3877-3815-42AE-BEBF-3787BDB69C56",
       "fileOrder" : "0630",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "087A4E98-2E36-4AED-A4C1-698C91CD9B55"
       ],
@@ -8850,7 +8850,7 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0632",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "F56657FC-2FE4-4CCC-8DAD-367780E34440"
       ],
