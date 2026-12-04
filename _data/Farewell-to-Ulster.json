@@ -11831,10 +11831,11 @@
       "category" : "narrative",
       "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
       "fileOrder" : "0880",
-      "status" : "undeveloped idea",
+      "status" : "getting started",
       "subjectUUIDs" : [
         "01D182F4-777F-455D-833C-7993AC66EC42",
-        "281DAE71-EDFB-43F5-981C-39C6B8C20B39"
+        "281DAE71-EDFB-43F5-981C-39C6B8C20B39",
+        "5F2F91B1-F72B-4A31-B92D-574E1B2BF64D"
       ],
       "text" : "handle bends over \nbehind kitchen door\nskinny bamboo cane \n\njust wait\nyour father\ncomes home",
       "title" : "Punishment",
