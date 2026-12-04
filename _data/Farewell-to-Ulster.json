@@ -11826,6 +11826,19 @@
       "text" : "inherited short jacket\nfrom Marks & Spencer\ndull mushroom brown\n\ntwo slant side pockets\nzipped up cold or rai\n\ndied in the dry cleaner",
       "title" : "Car coat",
       "uuid" : "F053E584-ACC1-41DA-A067-549B66CD5FE9"
+    },
+    {
+      "category" : "narrative",
+      "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
+      "fileOrder" : "0880",
+      "status" : "undeveloped idea",
+      "subjectUUIDs" : [
+        "01D182F4-777F-455D-833C-7993AC66EC42",
+        "281DAE71-EDFB-43F5-981C-39C6B8C20B39"
+      ],
+      "text" : "bent over handle \nbehind kitchen door\nskinny bamboo cane \n\njust wait\nyour father\ncomes home",
+      "title" : "Corporal punishment",
+      "uuid" : "C6C1FD18-B3EF-4C41-8DE6-8A466D724D23"
     }
   ],
   "subjects" : [
