@@ -11080,11 +11080,11 @@
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0818",
       "scratchpad" : "the dandilion\nhas a root\nthat goes deep down\ninto the ground ",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "FB6216FC-A6FE-453B-93C6-5C719BCB1321"
       ],
-      "text" : "dandelion root\ndig it up\ngoes deep down in the ground",
+      "text" : "dandelion root\ndig it up \ngrows deep down in the ground",
       "title" : "Root",
       "uuid" : "307A0CF2-4247-43EC-A5A6-B572E421BEFC"
     },
