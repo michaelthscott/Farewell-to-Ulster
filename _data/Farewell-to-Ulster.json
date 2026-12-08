@@ -11854,6 +11854,20 @@
       "text" : "stuffed dates\ndull turkey meat \nstuck round the table \nafternoon games on the carpet \n\nI love marzipan \nwhatever it is\n\nthe date box\nrepacked with \ncan I have the last one\n",
       "title" : "Christmas",
       "uuid" : "9A0BDE1C-BB55-473F-B12B-A14B85FF091A"
+    },
+    {
+      "category" : "narrative",
+      "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
+      "fileOrder" : "0882",
+      "status" : "in progress",
+      "subjectUUIDs" : [
+        "122E5A86-FB23-4F7B-9E3A-EE494FBD39C7",
+        "66C661EB-14B7-404A-BBDD-AA96573A6B19",
+        "C1031204-4082-4E21-81EB-699EE5F5818C"
+      ],
+      "text" : "next door Mr Spring \nin Gothic red brick\n\nbefore was home to\nmore friendly Sloans\n\nMrs Spring never seen\nson at boarding school \n\nthen Mum said son died\n\ndoor forced found \nhung by belt\n\ngone wrong\nundiscussed \n\n",
+      "title" : "Shadow",
+      "uuid" : "29E70953-D6C9-4E69-88F2-485994DF942C"
     }
   ],
   "subjects" : [
