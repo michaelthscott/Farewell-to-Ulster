@@ -2973,12 +2973,12 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0175",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D2B90C69-8D8B-4812-85BF-5717D55ADC26",
         "D3D54B58-91C1-45D4-AE27-8963F3032291"
       ],
-      "text" : "discovering me\nsky blue polo neck",
+      "text" : "me discovering me\nsky blue polo neck",
       "title" : "Shop window",
       "uuid" : "ADA39639-D675-4AF8-9948-F0F713A6FDE6"
     },
@@ -4019,12 +4019,12 @@
       "category" : "narrative",
       "eraUUID" : "03C1D8E2-5CAD-4A17-AC7C-F7362CC4560C",
       "fileOrder" : "0254",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "6DAEFA40-3546-4CB9-BC1F-D7C1F93333C5",
         "805C994F-34A7-4351-BD62-97454B8B00A9"
       ],
-      "text" : "shops shut at six\nbus queues\n\ninside anorak hood\n\nwho but me\nwould think to wear\nearplugs in the street",
+      "text" : "shops shut at six\nthen bus queues\n\ninside parka hood\n\nfeeling who but me \nwould think to wear \nearplugs in the street",
       "title" : "Shops shut",
       "uuid" : "23A5FDA0-FF46-4EEC-8DE4-7FB5F6E10ECF"
     },
