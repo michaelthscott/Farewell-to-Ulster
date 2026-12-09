@@ -1135,9 +1135,10 @@
       "category" : "narrative",
       "eraUUID" : "03C1D8E2-5CAD-4A17-AC7C-F7362CC4560C",
       "fileOrder" : "0040",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
-        "66C661EB-14B7-404A-BBDD-AA96573A6B19"
+        "66C661EB-14B7-404A-BBDD-AA96573A6B19",
+        "D1A854F1-CF5A-437A-956B-9367580C7F74"
       ],
       "text" : "asking Heather whether \nI can take off her bra \n\nreally there's no need\nto slyly ask her",
       "title" : "Snogging in the grass",
