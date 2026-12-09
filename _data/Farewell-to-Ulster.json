@@ -2805,11 +2805,11 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0162",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "281DAE71-EDFB-43F5-981C-39C6B8C20B39"
       ],
-      "text" : "see the hairs there\ngrowing up his back\nin swirly monkey whirls",
+      "text" : "see the hairs there\ngrowing up his back\nswirly monkey whirls",
       "title" : "Shoulder",
       "uuid" : "79CC6FD2-C1D6-41A8-A4B1-DC7BCB0F59F9"
     },
@@ -5297,7 +5297,7 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0352",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "805C994F-34A7-4351-BD62-97454B8B00A9",
         "C37628AB-D572-4377-97C5-919D4D584C96"
@@ -5946,7 +5946,7 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0402",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D99D600E-BC3A-4F79-9EBE-72B91600E03D"
       ],
@@ -8121,7 +8121,7 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0575",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "281DAE71-EDFB-43F5-981C-39C6B8C20B39"
       ],
@@ -8185,7 +8185,7 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0580",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D3D54B58-91C1-45D4-AE27-8963F3032291"
       ],
@@ -9545,11 +9545,11 @@
       "category" : "narrative",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0689",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D3D54B58-91C1-45D4-AE27-8963F3032291"
       ],
-      "text" : "Mummy's friend Jean Rabjohn\nthey were sea rangers together\nlooks like a sergeant major dog\n\nmakes pottery\nlike Mum would like to do\n\nit's my present for passing the 11+\na trip to London\n\nCarnaby Street velour \nand kipper ties",
+      "text" : "Mummy's friend Jean Rabjohn\nthey were sea rangers together\nlooks like a sergeant major dog\n\nmakes pottery\nlike Mum would like to do\n\nit's my present for passing the 11+\na trip to London\n\nCarnaby Street velour \ncolours of kipper ties",
       "title" : "Skipper",
       "uuid" : "5CA872C8-3DBE-456E-9EB7-CA63B1DED7FC"
     },
@@ -10704,7 +10704,7 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0786",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "F317C79E-8975-4B3A-A842-CA670BCE5DBF"
       ],
@@ -11236,7 +11236,7 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0831",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "C37628AB-D572-4377-97C5-919D4D584C96"
       ],
@@ -11273,7 +11273,7 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0834",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "670056E8-F6C4-4247-8D7B-C11382D0F657"
       ],
