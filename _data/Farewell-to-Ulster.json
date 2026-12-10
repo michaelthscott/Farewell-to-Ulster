@@ -11699,13 +11699,13 @@
       "category" : "lament",
       "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
       "fileOrder" : "0869",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "122E5A86-FB23-4F7B-9E3A-EE494FBD39C7",
         "BCFF7E65-2944-4526-B82A-851A9C95D343",
         "CDD2D804-8965-4ECE-BDAC-95B7FC0FC0B1"
       ],
-      "text" : "time to get another cat\nthey come down that road\nlike nobody's business",
+      "text" : "they come down that road\nlike nobody's business\n\ntime to get another cat",
       "title" : "Snowey",
       "uuid" : "54A1824A-F796-4FFF-8BFB-C86CC4117011"
     },
