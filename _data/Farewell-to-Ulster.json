@@ -6659,12 +6659,12 @@
       "category" : "complaint",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0458",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "1291394B-42B9-4035-9CE4-3B99CEE779C4"
       ],
-      "text" : "Dorothy Brittan\nat home behind her son's house\nlike a Granny Scott replacement\n\nmore obviously loving\nplus she's a Quaker\n\nwhy are we not Quakers Mum\nthey don't have a service\ndon't sing hymns\n\nthe Barritts too are Quakers",
-      "title" : "Society of Friends",
+      "text" : "at home behind her son's house\nlike a Granny Scott replacement\n\nmore obviously loving\nplus she's a Quaker\n\nwhy are we not Quakers Mum\n\ndon't have a service\ndon't sing hymns\n\nthe Barritts are Quakers too",
+      "title" : "Dorothy Brittan",
       "uuid" : "F491A985-4AE0-448E-9474-CAA5CEDA50C9"
     },
     {
