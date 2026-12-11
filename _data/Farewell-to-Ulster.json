@@ -11869,6 +11869,21 @@
       "text" : "next door Mr Spring \nin Gothic red brick\n\nbefore was home to\nmore friendly Sloans\n\nMrs Spring never seen\nson at boarding school \n\nthen Mum said son died\n\ndoor forced found \nhung by belt\n\ngone wrong\nundiscussed \n\n",
       "title" : "Shadow",
       "uuid" : "29E70953-D6C9-4E69-88F2-485994DF942C"
+    },
+    {
+      "category" : "lament",
+      "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
+      "eventUUIDs" : [
+        "C28EB18E-3285-4009-B1AD-B27CBE805EE2"
+      ],
+      "fileOrder" : "0883",
+      "status" : "in progress",
+      "subjectUUIDs" : [
+        "4D0CAA15-9794-41BA-8732-A45B1D1F309F"
+      ],
+      "text" : "America not visited \nseen everywhere \n\nblack & white\nelectric guitar\n\nVietnam negro\nHaight-Ashbury\n\ntrunk not boot\nsidewalk etc.\n\nUS or Europe?\nask the cinema\n\n\n",
+      "title" : "U.S.A",
+      "uuid" : "AD96BAF1-7026-4395-943D-EA79FDE1BF15"
     }
   ],
   "subjects" : [
