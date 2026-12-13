@@ -2794,12 +2794,12 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0161",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "1B648023-4DEF-428F-BB47-560A3B040709",
         "D3D54B58-91C1-45D4-AE27-8963F3032291"
       ],
-      "text" : "socks up\nboy scout\nlong woollen grey\n\nwhite elastic garter\ntwo cross cut green ribbons\n\nsocks up\nlong grey\nblack and yellow\nInchmarlo stripes\n\npulling his socks up\n\nover knee\nturn down\nover garter\n\nlong trousers\n\nlong grey\nno more\nsocks up",
+      "text" : "socks up\nboy scout\nlong woolly grey\n\nwhite elastic garter\ntwo cross cut green ribbons\n\nsocks up\nlong grey\nblack yellow stripes\n\nInchmarlo\npulling socks up\n\nover knee\nover garter\nturned down\n\nlong grey\nlong trousers\nno more socks up",
       "title" : "Socks",
       "uuid" : "4893BFD1-EAC3-4E35-B7D2-202B1F6281DF"
     },
