@@ -2832,11 +2832,11 @@
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0164",
       "scratchpad" : "fuschia bush\ndown Roundstone wall\ndangles red red petal bells\n\npassing fingers snatch\nbreak off the stem\nsuck hint of sweet\n\nfuschia bush\ndown Roundstone wall\ndangles red red petal bells\npassing fingers snatch\nsnap suck hint of sweet\n\nfuschia bush\ndown Roundstone lane\ndangles red red petal bell\npassing fingers snatch snap and suck\nfunny honey hint of sweet\n\nfuchsia bush\non Roundstone wall\ndangles red red petal bells\n\nfingers swoop\n\nsnatch and snap\nsuck out hint of sweet\n\nfuchsia bush\ndown Roundstone wall\ndangles red red petal bells\n\nsnatch and snap\nsuck out hint of sweet\n\nhey fuchsia bush\ndown Roundstone wall\ndangle red red petal bell\n\nsnatch fingers swoop\nsnap suck hint of sweet\n\na fuchsia bush\ndown Roundstone wall\ndangle red red petal bell\nidle fingers swoop\nsnatch and snap\nsuching hint of sweet\n\nit's a fuchsia bush\ndown Roundstone wall\ndangle red red petal bell\nswoop idle fingers swoop\nsnatch snatch and snap\nsuck for hint of sweet\n\ntumbling fuchsia\ndown along Roundstone walls\ndangling red star bells",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "6BC2C809-6E0C-4FC1-970C-6898357DE6BF"
       ],
-      "text" : "bossy fuschia bush\nspills over roundstone wall\nhanging petal bells in red so red\n\nI do like them just like that",
+      "text" : "bossy fuschia bush\nspill over Roundstone walls\nhanging petal bells in red so red\n\nI do like them just like that\nbright hedgerow bells\noutspoken girls",
       "title" : "Splendid",
       "uuid" : "5F5A8BB6-4D91-42D5-ADB2-4442B648EEA6"
     },
@@ -5185,12 +5185,12 @@
         "E9045DF2-0BF6-4C5C-8575-3CE2C3EA4ACB"
       ],
       "fileOrder" : "0342",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "38748FDE-EDBA-4F62-851C-FCA560C08CB1",
         "F317C79E-8975-4B3A-A842-CA670BCE5DBF"
       ],
-      "text" : "my spy suitcase\nmy secret spy tools\nbalsa pins clear plastic\n\nMan from UNCLE \nthrough the back of the tailor shop\nDerringer strapped to my forearm\n\ntheme tunes for 007\n\ngadgets\nHeath Robinson silly machines",
+      "text" : "my spy suitcase\nmy secret spy tools\nbalsa pins clear plastic\n\nMan from UNCLE \nthe back door tailor shop\nDerringer strapped to my forearm\n\ntheme tunes for 007\n\ngadgets\nHeath Robinson silly machines",
       "title" : "Spy",
       "uuid" : "6A657C88-1498-4A41-9EB0-2BA4949C8A8E"
     },
@@ -5474,7 +5474,7 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0366",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "5B51317A-87C9-4321-888F-419461AFEDF4",
         "C1031204-4082-4E21-81EB-699EE5F5818C"
@@ -5691,11 +5691,11 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0383",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "8ED11B87-901F-44F0-ADC3-F4DE88EFBA87"
       ],
-      "text" : "spider in my shirt\ncrawling round it tickles",
+      "text" : "spider in my shirt\ncrawling round tickles",
       "title" : "Spider",
       "uuid" : "14C7A149-19BC-4616-B0DC-9016C0391464"
     },
@@ -7504,7 +7504,7 @@
       "category" : "complaint",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0525",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D2B90C69-8D8B-4812-85BF-5717D55ADC26",
         "F56657FC-2FE4-4CCC-8DAD-367780E34440"
@@ -8902,7 +8902,7 @@
       "category" : "complaint",
       "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
       "fileOrder" : "0636",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "160CB9BF-7680-4F40-A253-3259DB5A5A62"
       ],
@@ -8950,11 +8950,11 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0640",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "6F93BE34-0064-474B-A55B-A6D7CB2FCBC8"
       ],
-      "text" : "it's for taking stones\nout of horse's hooves",
+      "text" : "useless knowledge \nit's for taking stones\nout of horse's hooves",
       "title" : "Spike",
       "uuid" : "13D66F19-24E0-45F1-AB63-CE9BA6D1AB68"
     },
@@ -10350,11 +10350,11 @@
       "category" : "narrative",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0756",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D2B90C69-8D8B-4812-85BF-5717D55ADC26"
       ],
-      "text" : "Sichael Mott’s\ngot a horsegabe\nthey see something I don't ",
+      "text" : "Sichael Mott’s\ngot a horsegabe\nsee something I don't ",
       "title" : "Sticks and stones",
       "uuid" : "53D1F5B1-602E-4647-83B1-518505C06C95"
     },
@@ -10375,7 +10375,7 @@
       "category" : "narrative",
       "eraUUID" : "03C1D8E2-5CAD-4A17-AC7C-F7362CC4560C",
       "fileOrder" : "0758",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "805C994F-34A7-4351-BD62-97454B8B00A9"
       ],
@@ -10450,11 +10450,11 @@
       "category" : "narrative",
       "eraUUID" : "ACDAF876-52F9-424C-867F-C24C0CA674D2",
       "fileOrder" : "0764",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "E28B3420-8274-473A-AF36-4F47E3E78D2B"
       ],
-      "text" : "interminably telling a joke\nlong after all guessed \nthe punchline \n\nheld us transfixed\ncarrying a rary bird to\nthe bottom of the garden \n\nin a wheelbarrow\nand reflected\ncasually\n\nit’s a long way to tip a rary",
+      "text" : "interminably telling a joke\nlong after all guessed \nthe punchline \n\nheld us transfixed\ncarrying a rary bird to\nthe bottom of his garden \n\nin a wheelbarrow\nand reflected\ncasually\n\nit’s a long way to tip a rary",
       "title" : "Speedy",
       "uuid" : "13197EBC-ED9A-44C0-9B3A-7EE0C54FE710"
     },
@@ -10915,7 +10915,7 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0804",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "01D182F4-777F-455D-833C-7993AC66EC42"
       ],
@@ -11251,11 +11251,11 @@
       "category" : "descriptive",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0832",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "AFD01569-9BE3-4CDF-85CC-A080A26514B2"
       ],
-      "text" : "squat bottle of Armagnac\nwho knows where it came from \nlived in the sideboard \nnever drunk",
+      "text" : "that squat bottle of Armagnac\nwhere when it came from \nlives in the sideboard \nnever really drunk",
       "title" : "Spirit",
       "uuid" : "14929542-0610-4279-901A-8ABCF395639A"
     },
