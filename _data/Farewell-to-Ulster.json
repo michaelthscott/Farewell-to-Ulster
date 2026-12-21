@@ -6216,11 +6216,11 @@
       "category" : "complaint",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0424",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "014473A3-C8A4-46D3-967C-9F0B79C03707"
       ],
-      "text" : "I’m a dalek\n\nwe go \nex\nter\nmin\nate\n\nblindest toilet plunger eye\nwheelchair under a bumpy bucket\nkitchen utensil ray gun\n\ngive us a break\nwatched it anyway\n",
+      "text" : "I’m a dalek\n\nex\nter\nmin\nate\n\nwheelchair bumpy bucket\nblind stick knob end eye\nkitchen utensil ray gun\ntoilet plunger hand\n\ngive us a break\nwatched it anyway\n",
       "title" : "Strange menace",
       "uuid" : "D0A58DC0-D40D-45F3-AF95-014AD6A4B595"
     },
@@ -6534,7 +6534,7 @@
       "category" : "descriptive",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0448",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "C462E70D-8579-4191-8D80-2C197DD7A3BE"
       ],
@@ -7984,11 +7984,11 @@
       "category" : "narrative",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0563",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "3ADE30B6-AB2C-418E-B713-A001C2D36EEC"
       ],
-      "text" : "smuggled that weirdness\nback into the house\n\nhid it asleep \nin the bedroom\n\nMichael\ndinner",
+      "text" : "smuggled that weirdness\nback into the house\n\nhid it asleep in\nthe bedroom\n\nMichael\ndinner",
       "title" : "Stoned",
       "uuid" : "2A5CC274-2F83-4DA1-AC63-A96FF7D034C3"
     },
