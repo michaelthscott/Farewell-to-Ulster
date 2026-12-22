@@ -4451,7 +4451,7 @@
       "category" : "descriptive",
       "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
       "fileOrder" : "0286",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "38748FDE-EDBA-4F62-851C-FCA560C08CB1"
       ],
@@ -5140,13 +5140,13 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0339",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "C37628AB-D572-4377-97C5-919D4D584C96",
         "CDD2D804-8965-4ECE-BDAC-95B7FC0FC0B1",
         "DCA2C0AB-DD9D-4A4C-991F-1ED4A81697A8"
       ],
-      "text" : "side door sun trap\nbench table folding chairs\n\nheaddress colour feathers\ntry stay on white hair head\n\nrose arch cat mint\nother way around the house\n",
+      "text" : "the side door is a sun trap\nbench table folding chairs\n\nheaddress colour feathers\ntry stay on white hair head\n\nrose arch there is catmint \nside way round the house\n",
       "title" : "Summer afternoon",
       "uuid" : "6157339D-A9BF-45DF-AF71-932A1CA090CA"
     },
@@ -7070,11 +7070,11 @@
       "category" : "descriptive",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0491",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "937498DF-E340-49CA-8134-82ED96E503EB"
       ],
-      "text" : "let me sleep\nin the afternoon sun\nsummer shadows",
+      "text" : "afternoon sun\ndrowse between \nsummer shadows",
       "title" : "Studying for exams",
       "uuid" : "68686935-5C6F-4BC0-8B9A-91D408A60870"
     },
@@ -11072,11 +11072,11 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0817",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "66C661EB-14B7-404A-BBDD-AA96573A6B19"
       ],
-      "text" : "pile of Studio International in the attic\n\nthumbnail\nblack and white\nphotos nudes\nin the adverts\nat the back\n\nclimb the ladder\nfind them there",
+      "text" : "stacked box\nin the attic\n\nthumbnail b&w\nphotos nudes\nin the adverts\nat the back\n\npull down ladder\nfind them there",
       "title" : "Studio International",
       "uuid" : "0C806D81-B4B6-44C8-AA16-4C4ADEAFE6D3"
     },
@@ -11551,11 +11551,11 @@
       "category" : "lament",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0856",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "EDF42329-B389-40CA-B5BC-E4CEBDA2A1EC"
       ],
-      "text" : "so to the Central Reference Library\nlike a lonely ant",
+      "text" : "and so to the Central \nReference Library\nlike a lonely ant",
       "title" : "Study",
       "uuid" : "B6462F96-985A-491A-9A65-104CC9903CEA"
     },
