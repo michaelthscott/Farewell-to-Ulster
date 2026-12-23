@@ -2545,11 +2545,11 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0142",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "7CA50585-8727-4BBD-BEF4-936ADADE9402"
       ],
-      "text" : "Mum near the kitchen\nDad at the head\nagainst the wall\n\nlooking down the table\nand the room\nboys next to Mum\nI bags the end\napex\nside for one\non my left\nGranny and Grandpa Scott\n\nlater\non my left\nGrandpa Scott\n\nthat's Daddy's Dad",
+      "text" : "Mum by kitchen\nDad at the head\nagainst the wall\n\nlooking down the table\nand into the room\nboys next to Mum\nI bags the end\napex\nside for one\nranged on my left\nGranny and Grandpa Scott\n\nlater\non my left\nGrandpa Scott\n\nthat's Daddy's Dad",
       "title" : "Sunday lunchtime table",
       "uuid" : "DFC0E87F-34F2-4B4D-83E7-7A49892FA626"
     },
@@ -9096,7 +9096,7 @@
       "category" : "descriptive",
       "eraUUID" : "955A02A6-3C2F-4604-8B43-6750E7CC1AB6",
       "fileOrder" : "0652",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "01D182F4-777F-455D-833C-7993AC66EC42"
       ],
@@ -10206,11 +10206,11 @@
       "category" : "lyric",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0744",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "FB6216FC-A6FE-453B-93C6-5C719BCB1321"
       ],
-      "text" : "warm cut-grass air\nshould be everywhere",
+      "text" : "so warm cut-grass air\nshould be everywhere",
       "title" : "Summer smell",
       "uuid" : "50B6F9DD-28D9-4D2D-981C-D77C47216625"
     },
