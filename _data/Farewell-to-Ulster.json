@@ -1983,12 +1983,12 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0101",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "9AA45080-C30E-4FB4-AC35-5F5EEA4F0B8B",
         "FD5A1206-49FB-4652-8D06-63C87EF99B75"
       ],
-      "text" : "clean off bark\ncarve a man's head\n\ndecapitate fields of grass\ncrumple poor cow parsley",
+      "text" : "clean off bark\ncarve man head\n\ndecapitate fields of grass\ncrumple poor cow parsley",
       "title" : "Sword stick",
       "uuid" : "92A5AB60-641B-49F3-9CB8-19B371B7E031"
     },
@@ -2406,11 +2406,11 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0132",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D3D54B58-91C1-45D4-AE27-8963F3032291"
       ],
-      "text" : "what's he doing\nhe should be studying\n\nmaking my Romeo shirt\nfloppy sleeves no collar\nties at neck and wrists\n\npale creamy yellow\nfabric a bit too heavy\nnever wore it really\n\nwhat's he doing\nhe should be studying\n\nguilty resentful feeling\nDaddy's right\n\nmother and son playing \nprimary school dressmaking\nmake believe lanky troubadour\n\nwhat's he doing\nhe should be studying",
+      "text" : "what's he doing\nhe should be studying\n\nmaking my Romeo shirt\nfloppy sleeves no collar\nties at neck and wrists\n\npale creamy yellow\nfabric a bit too heavy\nnever wore it really\n\nwhat's he doing\nhe should be studying\n\nguilty resentful feeling\nhalf know Daddy's right\n\nmother and son playing \nprimary school dressmaking\nmake believe lanky troubadour\n\nwhat's he doing\nhe should be studying",
       "title" : "Tension",
       "uuid" : "DE6FD43C-D819-4C54-BF34-0553DF2E32CA"
     },
@@ -4107,11 +4107,11 @@
       "category" : "descriptive",
       "eraUUID" : "BF57A2D9-B181-417B-81F9-55020069D93E",
       "fileOrder" : "0260",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "014473A3-C8A4-46D3-967C-9F0B79C03707"
       ],
-      "text" : "first television lives\nbottom of the trolley\nplug and aerial\ncurled at the back\n\nwheeled into the \ncentre of the room\nwhen we want to \nsee something\n\nsometimes just children's\nprogrammes like Andy Pandy\nand the Flowerpot Men\n\nother times we all sit down\nto watch drama or the News\n\nfinally got\nnew colour one\nbigger with legs of its own\n\nsquats in everyday corner\nwe watch it all the time ",
+      "text" : "first television lives\nbottom of the trolley\nboth plug and aerial\ncurled at the back\n\nwheeled into the \ncentre of the room\nwhen we want to \nsee something\n\nsometimes just children's\nprogrammes Andy Pandy\nand the Flowerpot Men\n\nother times we all sit down\nwatching drama or the News\n\nfinally got a\nnew colour one\nbigger with legs of its own\n\nsquats in everyday corner\nwe now watch it all the time ",
       "title" : "Television",
       "uuid" : "0A871429-858C-40BB-89AC-030B757EE115"
     },
@@ -5056,7 +5056,7 @@
       "category" : "descriptive",
       "eraUUID" : "E0980C38-7FCE-45AF-93FF-E46A1358CD14",
       "fileOrder" : "0333",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "EECAB2E4-D977-4D06-84F1-E233C4B34013"
       ],
@@ -6079,11 +6079,11 @@
       "category" : "descriptive",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0412",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "C37628AB-D572-4377-97C5-919D4D584C96"
       ],
-      "text" : "next to kitchen sink\nused by grimy hands\ngreen jelly goo it works",
+      "text" : "beside kitchen sink\nused by grimy hands\ngreen jelly goo it works",
       "title" : "Swarfega",
       "uuid" : "5153CA65-3612-40DD-902C-C882169F7D31"
     },
@@ -6507,7 +6507,7 @@
         "F5C40FF2-2679-4690-BCCD-60C0B107D85E"
       ],
       "fileOrder" : "0446",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "876C0503-2522-4DE9-97AB-A98F9660FA0D",
         "EDF42329-B389-40CA-B5BC-E4CEBDA2A1EC"
@@ -7480,11 +7480,11 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0523",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "FB6216FC-A6FE-453B-93C6-5C719BCB1321"
       ],
-      "text" : "lawn mower roar\nhedge clip snip\n\nMike can you fill the pond",
+      "text" : "lawn mower roar\nhedge clip snip\n\nMum calls Mike \ncan you fill the pond",
       "title" : "Tasks",
       "uuid" : "9B96A4BE-D82B-4FDF-8CFD-675FE18F8CFD"
     },
@@ -8730,10 +8730,10 @@
       "uuid" : "4457E426-5543-4593-87A2-0406AB72F7B1"
     },
     {
-      "category" : "descriptive",
+      "category" : "lyric",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0622",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "01D182F4-777F-455D-833C-7993AC66EC42"
       ],
@@ -9132,7 +9132,7 @@
       "category" : "descriptive",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0655",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "937498DF-E340-49CA-8134-82ED96E503EB"
       ],
@@ -9426,7 +9426,7 @@
       "category" : "lyric",
       "eraUUID" : "1E69A6D4-702B-4384-B7A3-0AE08E370F08",
       "fileOrder" : "0679",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "01D182F4-777F-455D-833C-7993AC66EC42"
       ],
@@ -9937,11 +9937,11 @@
       "category" : "descriptive",
       "eraUUID" : "EBE25509-202F-49AF-B654-A7746CCC01A2",
       "fileOrder" : "0721",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "E1D85D49-10DC-4F6D-92CD-39B53A5FDC00"
       ],
-      "text" : "I’ll give you a tinkle said Bonar\nreferring to the telephone",
+      "text" : "give you a tinkle said Bonar\nreferring to the telephone",
       "title" : "Telephone",
       "uuid" : "25B37040-FF79-489D-8B36-06507EAF4E62"
     },
@@ -10414,11 +10414,11 @@
       "category" : "descriptive",
       "eraUUID" : "ACDAF876-52F9-424C-867F-C24C0CA674D2",
       "fileOrder" : "0761",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "EDF42329-B389-40CA-B5BC-E4CEBDA2A1EC"
       ],
-      "text" : "equal sided red spell book\ndetailed dematerialiser",
+      "text" : "equal sided red spell book\ndetailed art dematerialiser",
       "title" : "Ten Years",
       "uuid" : "4754982C-4CAD-4B6C-BC40-030E38AE4D1E"
     },
@@ -11526,7 +11526,7 @@
       "category" : "narrative",
       "eraUUID" : "32AC857B-F7BA-484D-9D99-C6BA9D974976",
       "fileOrder" : "0854",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "F530FAE0-F126-447E-9C12-17C4CA78FD69"
       ],
