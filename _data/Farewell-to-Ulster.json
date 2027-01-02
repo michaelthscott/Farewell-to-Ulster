@@ -3035,7 +3035,7 @@
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0179",
       "scratchpad" : "i know i am the artistic one\noh yes i know i am that one\nthe bad at school\nthe mystic one\nthe rose bag",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "EDF42329-B389-40CA-B5BC-E4CEBDA2A1EC"
       ],
@@ -3099,12 +3099,12 @@
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0184",
       "scratchpad" : "Edenderry",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "C5289B40-ED6F-45EB-BF40-9FBC3E23BE23",
         "F8C2CB36-6367-4BBF-A1FB-9409E4D3901B"
       ],
-      "text" : "two buses \ninto town\n24 and 22\n\n22's the long way round\nbut it has the better view",
+      "text" : "two buses \ninto town\n24 and 22\n\nthe long way round is 22\nbut it has the better view",
       "title" : "The bus",
       "uuid" : "A07F3505-FBE6-48D6-9F8F-26868F0BEF7B"
     },
@@ -4573,12 +4573,12 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0295",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "D0A143CA-8080-4954-9C77-F1D22931F2D5"
       ],
-      "text" : "full colour \nGauguin illustrations\naspects of the picture\nthat entered my mind",
-      "title" : "Thames & Hudson",
+      "text" : "aspects of the picture\nGauguin illustrations\nThames & Hudson\nentered my mind",
+      "title" : "Full colour",
       "uuid" : "6AEBD76E-3A68-47D3-83B1-F20DF0C78642"
     },
     {
@@ -5544,11 +5544,11 @@
       "category" : "narrative",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0371",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "BCFF7E65-2944-4526-B82A-851A9C95D343"
       ],
-      "text" : "two in the front\neveryone else in the back\neverybody facing the same way\n\nour metal box\ngot a motor and four wheels\nwe're going for a drive on Sunday\n\nI like to watch\nthe side of the road\nhedgerow\nhedgerow\nhedgerow\n\nI spy with my little eye\nsomething beginning with\nanimal vegetable or mineral",
+      "text" : "two in the front\neveryone else in the back\neverybody facing the same way\n\nin our metal box\ngot a motor and four wheels\nwe're going for a drive on Sunday\n\nI like to watch the\nside of the road\nhedgerow\nhedgerow\nhedgerow\n\nI spy with my little eye\nsomething beginning with\nanimal vegetable or mineral",
       "title" : "The car",
       "uuid" : "A6E365DA-B959-40A6-A042-42B5322FCE38"
     },
@@ -6872,11 +6872,11 @@
       "category" : "narrative",
       "eraUUID" : "01686548-4384-46F3-A5CB-EDC2D83D34DB",
       "fileOrder" : "0474",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "EC4693DA-69DF-49FF-870B-3BB6DCF556FB"
       ],
-      "text" : "Mummy's daddy's bureau stands\npacked with Time Life books\n\nbound civilisations \nGreat Ages of Man\n\nchoose which one to look",
+      "text" : "Mummy's Daddy's bureau\nerect with Time Life books\n\nbound civilisations \nGreat Ages of Man\n\nchoose which one to look",
       "title" : "The bureau",
       "uuid" : "59A4D2CE-2CC1-42FE-BE05-EA7919259B08"
     },
