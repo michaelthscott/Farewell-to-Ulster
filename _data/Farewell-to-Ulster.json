@@ -11610,11 +11610,11 @@
       "category" : "descriptive",
       "eraUUID" : "F487E1AC-48D1-4F82-9954-1DDF108B988A",
       "fileOrder" : "0860",
-      "status" : "getting started",
+      "status" : "in progress",
       "subjectUUIDs" : [
         "281DAE71-EDFB-43F5-981C-39C6B8C20B39"
       ],
-      "text" : "black and gold\nback of the cupboard\nlocked with a key",
+      "text" : "back of the cupboard\nblack and gold metal \nhe locks with a key",
       "title" : "The deed box",
       "uuid" : "ECA2C531-C56D-4F50-8E4D-02492F543EDD"
     },
